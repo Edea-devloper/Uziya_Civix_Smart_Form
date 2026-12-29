@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "civix-smart-form-client-side-solution",
+    "id": "16c1cd3e-c431-4d30-89b0-d7bce1b31a02",
+    "version": "1.0.1.3",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Civix-Smart-Form description"
+      },
+      "longDescription": {
+        "default": "Civix-Smart-Form description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "civix-smart-form Feature",
+        "description": "The feature that activates elements of the civix-smart-form solution.",
+        "id": "5ad544ab-f8f7-4080-b3cd-9ec5fbc2c67c",
+        "version": "1.0.1.3"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/civix-smart-form.sppkg"
+  }
+}

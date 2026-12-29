@@ -1,0 +1,14 @@
+[
+  { "id": 186, "fullName": "עוזיה חיימי",  "email": "uziya@haifa-civix.gov.il", "authority": "חיפה", "stage": "הטמעה", "status": "מלא", "updatedAt": "2026-08-14" },
+  { "id": 187, "fullName": "מאיה כהן",     "email": "maya@tlv.gov.il", "authority": "תל אביב-יפו", "stage": "פיתוח פתרונות", "status": "מלא", "updatedAt": "2026-09-02" },
+  { "id": 188, "fullName": "דניאל לוי",    "email": "daniel@jerusalem.gov.il", "authority": "ירושלים", "stage": "אישור היוזמות", "status": "טיוטה", "updatedAt": "2026-09-07" },
+  { "id": 189, "fullName": "רותם שרון",    "email": "rotem@beersheva.gov.il", "authority": "באר שבע", "stage": "מחקר שטח", "status": "מלא", "updatedAt": "2026-08-21" },
+  { "id": 190, "fullName": "שירה גולן",    "email": "shira@rishon.gov.il", "authority": "ראשון לציון", "stage": "הטמעה", "status": "מלא", "updatedAt": "2026-07-30" },
+  { "id": 191, "fullName": "אריאל כץ",     "email": "ariel@petahtikva.gov.il", "authority": "פתח תקווה", "stage": "פרוטוטייפ", "status": "טיוטה", "updatedAt": "2026-09-05" },
+  { "id": 192, "fullName": "נועה אברהם",   "email": "noa@holon.gov.il", "authority": "חולון", "stage": "מחקר שטח", "status": "מלא", "updatedAt": "2026-08-18" },
+  { "id": 193, "fullName": "יואב מזרחי",   "email": "yoav@ramatgan.gov.il", "authority": "רמת גן", "stage": "פיתוח פתרונות", "status": "טיוטה", "updatedAt": "2026-09-06" },
+  { "id": 194, "fullName": "תמר וינוגרד",  "email": "tamar@ashdod.gov.il", "authority": "אשדוד", "stage": "בחירת רשויות וגיוס צוותים והכשרה", "status": "מלא", "updatedAt": "2026-06-09" },
+  { "id": 195, "fullName": "אבי שמואלי",   "email": "avi@netanya.gov.il", "authority": "נתניה", "stage": "מחקר מקדים", "status": "מלא", "updatedAt": "2026-07-22" },
+  { "id": 196, "fullName": "ליאור בן-דוד", "email": "lior@yokneam.gov.il", "authority": "יקנעם", "stage": "מחקר מקדים", "status": "טיוטה", "updatedAt": "2026-09-08" },
+  { "id": 197, "fullName": "פאטמה אבו סיאם", "email": "fatma@rahat.gov.il", "authority": "רהט", "stage": "פרוטוטייפ", "status": "מלא", "updatedAt": "2026-08-27" }
+]

@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": false,
+    "nodeVersion": "22.14.0",
+    "sdksVersions": {},
+    "version": "1.23.2",
+    "libraryName": "civix-smart-form",
+    "libraryId": "16c1cd3e-c431-4d30-89b0-d7bce1b31a02",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "Civix-Smart-Form",
+    "solutionShortDescription": "Civix-Smart-Form description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "civix-forms-management-dashboard-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/civixFormsManagementDashboard/CivixFormsManagementDashboardWebPart.js",
+          "manifest": "./src/webparts/civixFormsManagementDashboard/CivixFormsManagementDashboardWebPart.manifest.json"
+        }
+      ]
+    },
+    "civix-smart-form-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/civixSmartForm/CivixSmartFormWebPart.js",
+          "manifest": "./src/webparts/civixSmartForm/CivixSmartFormWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "CivixFormsManagementDashboardWebPartStrings": "lib/webparts/civixFormsManagementDashboard/loc/{locale}.js",
+    "CivixSmartFormWebPartStrings": "lib/webparts/civixSmartForm/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+  }
+}
